@@ -1,0 +1,10 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Install Parity</title>
+<style>body{font-family:-apple-system,sans-serif;background:#090a0b;color:#eee;text-align:center;padding:48px 16px}
+a{display:inline-block;margin-top:24px;padding:14px 28px;border-radius:12px;background:#d4af37;color:#000;text-decoration:none;font-weight:600}
+p{color:#999;font-size:14px}</style></head>
+<body><h1>Parity</h1><p>Version __VERSION__</p>
+<a href="itms-services://?action=download-manifest&url=__MANIFEST_URL__">Install on iPhone</a>
+<p>First install: Settings &rarr; General &rarr; VPN &amp; Device Management &rarr; trust the CAT certificate.</p>
+</body></html>
