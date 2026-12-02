@@ -4,3 +4,6 @@ ios/App/build/
 ios/App/App/public/
 .DS_Store
 xcuserdata/
+_backup/
+ios-backup/
+*.zip
